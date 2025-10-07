@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sci-8-1",
+    "class": 8,
+    "subject": "Science",
+    "title": "Food: Components and Balanced Diet",
+    "content": "Nutrients, balanced meals, importance and examples."
+  },
+  {
+    "id": "sci-8-2",
+    "class": 8,
+    "subject": "Science",
+    "title": "Microorganisms: Friend and Foe",
+    "content": "Types of microbes, benefits and diseases they cause."
+  },
+  {
+    "id": "sci-8-3",
+    "class": 8,
+    "subject": "Science",
+    "title": "Synthetic Fibres and Plastics",
+    "content": "Difference between natural and synthetic, properties, and uses."
+  },
+  {
+    "id": "sci-8-4",
+    "class": 8,
+    "subject": "Science",
+    "title": "Metals and Non-metals",
+    "content": "Physical properties, reactions and uses."
+  },
+  {
+    "id": "sci-8-5",
+    "class": 8,
+    "subject": "Science",
+    "title": "Coal and Petroleum",
+    "content": "Formation, uses and environmental concerns."
+  },
+  {
+    "id": "sci-8-6",
+    "class": 8,
+    "subject": "Science",
+    "title": "Combustion and Flame",
+    "content": "Types of combustion, flame zones and safety."
+  },
+  {
+    "id": "sci-8-7",
+    "class": 8,
+    "subject": "Science",
+    "title": "Conservation of Plants and Animals",
+    "content": "Biodiversity, conservation methods and reserves."
+  },
+  {
+    "id": "sci-8-8",
+    "class": 8,
+    "subject": "Science",
+    "title": "Cell \u2014 Structure and Functions",
+    "content": "Cell organelles and their roles."
+  },
+  {
+    "id": "sci-8-9",
+    "class": 8,
+    "subject": "Science",
+    "title": "Reproduction in Animals",
+    "content": "Modes of reproduction and life cycles."
+  },
+  {
+    "id": "sci-8-10",
+    "class": 8,
+    "subject": "Science",
+    "title": "Force and Pressure",
+    "content": "Basic laws of force, pressure concepts and examples."
+  }
+]
